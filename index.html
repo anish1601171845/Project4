@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Ebus Management - Login</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="manifest" href="manifest.json"/>
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="user.html">User</a>
+    <a href="driver.html">Driver</a>
+    <a href="admin.html">Admin</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>Login</h1>
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required/>
+        <input type="password" id="loginPassword" placeholder="Password" required/>
+        <button type="submit">Login</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js').catch(e=>console.log('SW failed',e));
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Driver Panel</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="manifest" href="manifest.json"/>
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="user.html">User</a>
+    <a href="driver.html">Driver</a>
+    <a href="admin.html">Admin</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>Driver Panel</h1>
+      <h2>Post Bus Information</h2>
+      <form id="busInfoForm">
+        <input type="text" id="busName" placeholder="Bus name" required />
+        <input type="text" id="busType" placeholder="Bus type" required />
+        <input type="text" id="contact" placeholder="Contact number" required />
+        <input type="text" id="route" placeholder="Route (Source-Destination) e.g. A-B" required />
+        <button type="submit">Post Bus</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Live Location</h2>
+      <p id="currentBusIdP">No bus posted yet.</p>
+      <button id="shareLocationBtn">Start/Stop Sharing</button>
+      <p id="geoStatus"></p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

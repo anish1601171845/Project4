@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>User Panel</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="manifest" href="manifest.json"/>
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="user.html">User</a>
+    <a href="driver.html">Driver</a>
+    <a href="admin.html">Admin</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>User Panel</h1>
+      <h2>Search Bus Location</h2>
+      <form id="searchBusForm">
+        <input type="text" id="source" placeholder="Source" required />
+        <input type="text" id="destination" placeholder="Destination" required />
+        <button type="submit">Search</button>
+      </form>
+      <div id="busResults"></div>
+    </section>
+
+    <section class="card">
+      <h2>Live Bus Map</h2>
+      <div id="map" style="height:520px; width:100%;"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
